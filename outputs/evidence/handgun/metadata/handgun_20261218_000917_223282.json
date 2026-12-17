@@ -1,0 +1,22 @@
+{
+    "class_id": 1,
+    "class_name": "handgun",
+    "confidence": 0.4645,
+    "track_id": 8,
+    "frame_number": 648,
+    "timestamp": "2026-12-18T00:09:17.225287",
+    "bbox": {
+        "x1": 209,
+        "y1": 305,
+        "x2": 304,
+        "y2": 392
+    },
+    "image_size": {
+        "width": 640,
+        "height": 480
+    },
+    "files": {
+        "full_frame": "outputs\\evidence\\handgun\\full_frames\\handgun_20261218_000917_223282.jpg",
+        "crop": "outputs\\evidence\\handgun\\crops\\handgun_20261218_000917_223282.jpg"
+    }
+}
